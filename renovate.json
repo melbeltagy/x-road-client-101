@@ -4,5 +4,28 @@
     "build/**",
     "**/build/**",
     "**/node_modules/**"
+  ],
+  "packageRules": [
+    {
+      "description": "Pin Java to 25 (LTS). 26 and 27 are non-LTS. Lift when the next LTS ships.",
+      "matchManagers": ["dockerfile"],
+      "matchDepNames": ["eclipse-temurin"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "Pin setup-java java-version to 25 (LTS). 26 and 27 are non-LTS. Lift when the next LTS ships.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["java-jdk"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "Pin TypeScript to 6.x. vue-tsc 3.3.14 does not support TS 7 (ERR_PACKAGE_PATH_NOT_EXPORTED on ./lib/tsc). Lift when vue-tsc ships a TS-7-capable release.",
+      "matchManagers": ["npm"],
+      "matchDepNames": ["typescript"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
   ]
 }
