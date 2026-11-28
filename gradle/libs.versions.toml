@@ -1,12 +1,12 @@
 [versions]
-spring-boot = "4.1.2"
+spring-boot = "4.2.0"
 jacoco = "0.8.16"
 checkstyle = "14.4.0"
 mapstruct = "1.6.3"
 archunit = "1.5.1"
 bouncycastle = "1.87"
 node-gradle = "7.1.0"
-spotbugs = "6.5.13"
+spotbugs = "6.5.15"
 owasp-dependencycheck = "13.0.0"
 cyclonedx-bom = "3.6.1"
 
