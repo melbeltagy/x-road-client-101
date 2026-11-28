@@ -167,7 +167,11 @@ dependencyCheck {
 node {
     nodeProjectDir.set(file("${project.projectDir}/src/main/webapp"))
     version.set("24.22.2")  // LTS version
-    pnpmVersion.set("12.18.0")
+    pnpmVersion.set(
+        Regex("\"packageManager\"\\s*:\\s*\"pnpm@([^\"]+)\"")
+            .find(file("${project.projectDir}/src/main/webapp/package.json").readText())!!
+            .groupValues[1],
+    )
     download.set(true)
 }
 
