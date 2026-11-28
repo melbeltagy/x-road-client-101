@@ -59,8 +59,7 @@ const highlightSegments = computed(() => {
       @update:model-value="$emit('update:modelValue', $event)"
     />
     <div v-if="highlightSegments" class="font-monospace highlight-overlay" aria-hidden="true">
-      <span class="overlay-invisible">{{ highlightSegments.before }}</span
-      ><span class="overlay-bad">{{ highlightSegments.bad }}</span
+      <span class="overlay-invisible">{{ highlightSegments.before }}</span><span class="overlay-bad">{{ highlightSegments.bad }}</span
       ><span class="overlay-invisible">{{ highlightSegments.after }}</span>
     </div>
   </div>

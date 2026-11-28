@@ -33,6 +33,11 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    # vue-tsc 3.3.14 cannot load TS 7 (ERR_PACKAGE_PATH_NOT_EXPORTED on ./lib/tsc).
+    # Lift once vue-tsc ships a TS-7-capable release. Mirrored in renovate.json.
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 5
 
   # GitHub Actions
