@@ -7,7 +7,7 @@ archunit = "1.5.1"
 bouncycastle = "1.87"
 node-gradle = "7.1.0"
 spotbugs = "6.5.15"
-owasp-dependencycheck = "13.0.0"
+owasp-dependencycheck = "13.1.0"
 cyclonedx-bom = "3.6.1"
 
 [libraries]
